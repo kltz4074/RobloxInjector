@@ -1,0 +1,8 @@
+[
+{
+  "directory": "C:/Users/kltzqu/Documents/PidorLL/build",
+  "command": "C:\\Users\\kltzqu\\Documents\\mingw64\\bin\\g++.exe   -g -std=gnu++14 -o CMakeFiles\\PidorInjector.dir\\src\\injector.cpp.obj -c C:\\Users\\kltzqu\\Documents\\PidorLL\\src\\injector.cpp",
+  "file": "C:/Users/kltzqu/Documents/PidorLL/src/injector.cpp",
+  "output": "CMakeFiles/PidorInjector.dir/src/injector.cpp.obj"
+}
+]

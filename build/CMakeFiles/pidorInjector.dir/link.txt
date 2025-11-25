@@ -1,0 +1,3 @@
+"C:\Program Files\CMake\bin\cmake.exe" -E rm -f CMakeFiles\PidorInjector.dir/objects.a
+C:\Users\kltzqu\Documents\mingw64\bin\ar.exe qc CMakeFiles\PidorInjector.dir/objects.a @CMakeFiles\PidorInjector.dir\objects1.rsp
+C:\Users\kltzqu\Documents\mingw64\bin\g++.exe -g -Wl,--whole-archive CMakeFiles\PidorInjector.dir/objects.a -Wl,--no-whole-archive -o PidorInjector.exe -Wl,--out-implib,libPidorInjector.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\PidorInjector.dir\linkLibs.rsp
